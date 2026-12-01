@@ -67,13 +67,4 @@
     });
   }
 
-  document.querySelectorAll('[data-contact-form]').forEach(form => {
-    form.addEventListener('submit', event => {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-      const status = form.querySelector('.form-status');
-      if (status) status.textContent = 'Thank you. Your message is ready, but this site needs a configured email or form service to deliver it to the school.';
-      form.reset();
-    });
-  });
 })();

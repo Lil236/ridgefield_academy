@@ -20,7 +20,7 @@
   <body>
     <div id="site-header"></div>
     <main id="main">
-      <section class="page-hero">
+      <section class="page-hero" style="--page-hero-image: url('https://images.pexels.com/photos/9654933/pexels-photo-9654933.jpeg?auto=compress&cs=tinysrgb&w=1800')">
         <div class="container page-hero-inner">
           <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="../index.html">Home</a><span>&#8250;</span
@@ -71,14 +71,8 @@
               </div>
             </div>
             <div class="map-panel">
-              <iframe
-                src="https://maps.app.goo.gl/9htiSyCyXEvpTasn6"
-                title="Ridgefield Academy on Google Maps"
-                loading="lazy"
-                allowfullscreen
-                referrerpolicy="no-referrer-when-downgrade"
-              ></iframe
-              ><a
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.491025077156!2d-1.617047688735253!3d6.709769320941356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdb9787216e583d%3A0xe59f5d37ff4aa6e7!2sRidgefield%20Academy!5e0!3m2!1sen!2sgh!4v1796123499518!5m2!1sen!2sgh" title="Map showing Ridgefield Academy" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              <a
                 href="https://maps.app.goo.gl/9htiSyCyXEvpTasn6"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -87,7 +81,8 @@
               >
             </div>
           </div>
-          <form class="contact-form" data-contact-form>
+          <form class="contact-form" data-contact-form="contact">
+            <input type="text" name="website" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <div class="field">
               <label for="contact-name">Full name</label
               ><input
@@ -150,5 +145,6 @@
     ></script>
     <script src="../js/page-shell.js" defer></script>
     <script src="../js/site.js" defer></script>
+    <script type="module" src="../js/firebase.js"></script>
   </body>
 </html>

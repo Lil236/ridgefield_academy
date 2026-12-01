@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#101447" />
+    <title>Enquiries | Ridgefield Academy Admin</title>
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body class="admin-body">
+    <main class="admin-shell">
+      <header class="admin-header">
+        <a class="admin-brand" href="../index.html">Ridgefield Academy <span>ADMIN</span></a>
+        <a class="admin-public-link" href="../index.html">View website ↗</a>
+      </header>
+
+      <section class="admin-login" id="admin-login" hidden>
+        <div class="admin-panel login-panel">
+          <p class="eyebrow">STAFF ACCESS</p>
+          <h1>Sign in to enquiries</h1>
+          <p class="admin-muted">Use an authorized school administrator account.</p>
+          <form id="login-form">
+            <label for="admin-email">Email address</label>
+            <input id="admin-email" name="email" type="email" autocomplete="username" required />
+            <label for="admin-password">Password</label>
+            <input id="admin-password" name="password" type="password" autocomplete="current-password" required />
+            <button class="button" type="submit">Sign in</button>
+            <p class="admin-status" id="login-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="admin-inbox" hidden>
+        <div class="admin-welcome">
+          <div><p class="eyebrow">SCHOOL OFFICE</p><h1>Enquiries</h1><p class="admin-muted">Review, organize and respond to messages from families.</p></div>
+          <button class="button admin-signout" id="sign-out" type="button">Sign out</button>
+        </div>
+        <div class="admin-toolbar">
+          <label class="admin-search-label" for="enquiry-search">Search messages</label>
+          <input id="enquiry-search" type="search" placeholder="Name, email, subject or message" />
+          <label class="admin-filter-label" for="enquiry-filter">Show</label>
+          <select id="enquiry-filter"><option value="all">All messages</option><option value="new">New</option><option value="read">Read</option><option value="archived">Archived</option></select>
+          <button class="button button-outline" id="refresh-enquiries" type="button">Refresh</button>
+        </div>
+        <p class="admin-status" id="inbox-status" role="status" aria-live="polite">Loading enquiries…</p>
+        <div class="admin-count" id="enquiry-count"></div>
+        <div class="enquiry-list" id="enquiry-list" aria-live="polite"></div>
+      </section>
+      <footer class="admin-footer">Private school administration area. Sign out when finished.</footer>
+    </main>
+    <script type="module" src="admin.js"></script>
+  </body>
+</html>

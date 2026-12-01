@@ -313,15 +313,7 @@ textarea:focus-visible {
 .hero-placeholder {
   position: absolute;
   inset: 0;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(135deg, #1824bd, #101447 70%);
-}
-.hero-placeholder img {
-  width: min(38vw, 410px);
-  max-height: 72%;
-  object-fit: contain;
-  opacity: 0.34;
+  background: linear-gradient(90deg, rgba(10, 13, 48, 0.92), rgba(10, 13, 48, 0.35)), url("https://images.pexels.com/photos/28593054/pexels-photo-28593054.jpeg?auto=compress&cs=tinysrgb&w=2000") center 42% / cover no-repeat;
 }
 .hero-video {
   position: absolute;
@@ -484,9 +476,7 @@ textarea:focus-visible {
 .welcome-visual img {
   width: 100%;
   height: 430px;
-  object-fit: contain;
-  padding: 36px;
-  background: linear-gradient(145deg, #eef0ff, #dce0f4);
+  object-fit: cover;
 }
 .welcome-visual .image-tag {
   position: absolute;
@@ -562,9 +552,7 @@ textarea:focus-visible {
 .about-image img {
   height: 400px;
   width: 100%;
-  object-fit: contain;
-  padding: 34px;
-  background: linear-gradient(145deg, #eef0ff, #dce0f4);
+  object-fit: cover;
 }
 .about-image::after {
   content: "";
@@ -606,9 +594,7 @@ textarea:focus-visible {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  padding: 22px;
-  background: linear-gradient(145deg, #eef0ff, #dce0f4);
+  object-fit: cover;
   opacity: 0.66;
   transition:
     transform 0.45s,
@@ -753,8 +739,7 @@ textarea:focus-visible {
 .gallery-card img {
   width: 100%;
   height: 100%;
-  padding: 30px;
-  object-fit: contain;
+  object-fit: cover;
   transition: transform 0.35s;
 }
 .gallery-card:hover img {
@@ -868,6 +853,14 @@ textarea:focus-visible {
   background: #fff;
   border: 1px solid var(--line);
   box-shadow: 0 9px 30px rgba(16, 20, 71, 0.045);
+}
+.form-honeypot {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
 }
 .field {
   display: grid;
@@ -984,7 +977,7 @@ textarea:focus-visible {
   position: relative;
   background:
     linear-gradient(90deg, rgba(11, 15, 54, 0.9), rgba(11, 15, 54, 0.72)),
-    url("../assets/images/Ridgefield%20logo.png") center 45% / auto 80% no-repeat,
+    var(--page-hero-image, url("https://images.pexels.com/photos/28593054/pexels-photo-28593054.jpeg?auto=compress&cs=tinysrgb&w=1800")) center 45% / cover no-repeat,
     var(--navy);
   color: #fff;
 }
@@ -1090,14 +1083,13 @@ textarea:focus-visible {
 }
 .portrait-placeholder {
   aspect-ratio: 4/5;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(145deg, #e5e8fb, #c9cee9);
+  overflow: hidden;
+  background: #e5e8fb;
 }
 .portrait-placeholder img {
-  width: 72%;
-  height: 72%;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .programme-detail {
   display: grid;
@@ -1182,26 +1174,31 @@ textarea:focus-visible {
 }
 .map-panel {
   margin-top: 25px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  padding: 24px;
+  overflow: hidden;
   border: 1px solid var(--line);
-  background: var(--cloud);
-  color: var(--navy);
-  text-align: center;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: var(--shadow);
 }
 .map-panel iframe {
+  display: block;
   width: 100%;
-  min-height: 300px;
+  height: clamp(260px, 28vw, 360px);
   border: 0;
   background: #e8ebf5;
 }
 .map-panel a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
   font-size: 0.8rem;
   color: var(--blue);
   font-weight: 700;
+}
+.map-panel a:hover {
+  color: var(--blue-dark);
 }
 .academic-intro {
   max-width: 770px;

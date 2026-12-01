@@ -76,7 +76,7 @@
     <main id="main">
       
       <section class="hero">
-        <div class="hero-placeholder" aria-hidden="true"><img src="assets/images/Ridgefield logo.png" alt=""></div>
+        <div class="hero-placeholder" aria-hidden="true"></div>
         <div class="container hero-inner">
           <div class="hero-copy">
             <p class="hero-kicker">OUR SCHOOL COMMUNITY</p>
@@ -113,7 +113,7 @@
         <div class="container welcome-grid">
           <div class="welcome-visual">
             <img
-              src="assets/images/Ridgefield logo.png"
+              src="https://images.pexels.com/photos/28593054/pexels-photo-28593054.jpeg?auto=compress&cs=tinysrgb&w=1200"
               alt=""
               loading="lazy"
             /><span class="image-tag">Growing together at Ridgefield</span>
@@ -130,7 +130,7 @@
             <div class="signature">
               <img
                 class="signature-logo"
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/9654933/pexels-photo-9654933.jpeg?auto=compress&cs=tinysrgb&w=1200"
                 alt="Ridgefield Academy crest"
                 loading="lazy"
               />
@@ -166,7 +166,7 @@
           </div>
           <div class="about-image">
             <img
-              src="assets/images/Ridgefield logo.png"
+              src="https://images.pexels.com/photos/14554004/pexels-photo-14554004.jpeg?auto=compress&cs=tinysrgb&w=800"
               alt=""
               loading="lazy"
             />
@@ -185,7 +185,7 @@
           <div class="programme-grid">
             <article class="programme-card">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/8617772/pexels-photo-8617772.jpeg?auto=compress&cs=tinysrgb&w=800"
                 alt="Children enjoying an early learning activity"
                 loading="lazy"
               />
@@ -199,7 +199,7 @@
             </article>
             <article class="programme-card">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/28593054/pexels-photo-28593054.jpeg?auto=compress&cs=tinysrgb&w=800"
                 alt="Young child learning through play"
                 loading="lazy"
               />
@@ -213,7 +213,7 @@
             </article>
             <article class="programme-card">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/8423457/pexels-photo-8423457.jpeg?auto=compress&cs=tinysrgb&w=800"
                 alt="Primary learners participating in a lesson"
                 loading="lazy"
               />
@@ -227,7 +227,7 @@
             </article>
             <article class="programme-card">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/34526416/pexels-photo-34526416.jpeg?auto=compress&cs=tinysrgb&w=800"
                 alt="Students learning in a classroom"
                 loading="lazy"
               />
@@ -241,7 +241,7 @@
             </article>
             <article class="programme-card">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/8617741/pexels-photo-8617741.jpeg?auto=compress&cs=tinysrgb&w=800"
                 alt="Older students collaborating on their studies"
                 loading="lazy"
               />
@@ -305,35 +305,35 @@
           <div class="facility-grid">
             <div class="facility">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/9654933/pexels-photo-9654933.jpeg?auto=compress&cs=tinysrgb&w=900"
                 alt=""
                 loading="lazy"
               /><span>Bright classrooms</span>
             </div>
             <div class="facility">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/14554004/pexels-photo-14554004.jpeg?auto=compress&cs=tinysrgb&w=900"
                 alt=""
                 loading="lazy"
               /><span>Reading corner</span>
             </div>
             <div class="facility">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/8423457/pexels-photo-8423457.jpeg?auto=compress&cs=tinysrgb&w=900"
                 alt=""
                 loading="lazy"
               /><span>Creative studio</span>
             </div>
             <div class="facility">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/8617772/pexels-photo-8617772.jpeg?auto=compress&cs=tinysrgb&w=900"
                 alt=""
                 loading="lazy"
               /><span>Outdoor play</span>
             </div>
             <div class="facility">
               <img
-                src="assets/images/Ridgefield logo.png"
+                src="https://images.pexels.com/photos/5306436/pexels-photo-5306436.jpeg?auto=compress&cs=tinysrgb&w=900"
                 alt=""
                 loading="lazy"
               /><span>Community space</span>
@@ -359,7 +359,7 @@
           </div>
         </div>
       </section>
-      <!-- The form displays a notice until a delivery service is connected. -->
+      <!-- Enquiries are submitted to the Firebase Firestore backend. -->
       <section class="section contact-band">
         <div class="container contact-grid">
           <div>
@@ -400,14 +400,16 @@
               </div>
             </div>
           </div>
-          <form class="contact-form" data-contact-form>
+          <form class="contact-form" data-contact-form="home">
+            <input type="text" name="website" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <div class="field">
               <label for="home-name">Your name</label
               ><input id="home-name" name="name" autocomplete="name" required />
             </div>
             <div class="field">
               <label for="home-email">Email address</label
-              ><input
+              >
+              <input
                 id="home-email"
                 name="email"
                 type="email"
@@ -417,7 +419,8 @@
             </div>
             <div class="field full">
               <label for="home-subject">What would you like to know?</label
-              ><select id="home-subject" name="subject">
+              >
+              <select id="home-subject" name="subject">
                 <option>Admissions</option>
                 <option>Academic programmes</option>
                 <option>School visit</option>
@@ -426,7 +429,8 @@
             </div>
             <div class="field full">
               <label for="home-message">Message</label
-              ><textarea id="home-message" name="message" required></textarea>
+              >
+              <textarea id="home-message" name="message" required></textarea>
             </div>
             <button class="button" type="submit">
               Send an enquiry <span class="arrow">&#8599;</span>
@@ -439,8 +443,8 @@
     <footer class="site-footer">
       <div class="container footer-main">
         <div class="footer-brand">
-          <a class="brand" href="index.html"
-            ><img
+          <a class="brand" href="index.html">
+            <img
               src="assets/images/Ridgefield logo.png"
               alt=""
             />
@@ -511,5 +515,6 @@
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
     <script src="js/site.js" defer></script>
+    <script type="module" src="js/firebase.js"></script>
   </body>
 </html>
