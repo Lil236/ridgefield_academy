@@ -926,6 +926,32 @@ textarea:focus-visible {
   color: rgba(255, 255, 255, 0.6);
   font-size: 0.8rem;
 }
+.footer-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.footer-social a {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 50%;
+  color: rgba(255, 255, 255, 0.78);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.footer-social a:hover,
+.footer-social a:focus-visible {
+  border-color: #e8d5a8;
+  background: #e8d5a8;
+  color: #0d1036;
+}
+.footer-social svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
 .footer-col h3 {
   margin: 3px 0 17px;
   color: #e8d5a8;
